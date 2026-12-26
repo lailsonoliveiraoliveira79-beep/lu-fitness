@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}</style>
+<title>Lu Fitness Cametá</title>
+<meta name="claude:search" content="Site da academia Lu Fitness em Cametá, no Pará. Mostra modalidades, horários com aviso de aberto ou fechado, duas unidades com mapa e contato por WhatsApp, e-mail e Instagram.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;700&display=swap">
+<style>
+/* layout: faixas de cor em tela cheia; tipografia de cartaz de academia */
+:root{--ink:#1d1030;--paper:#f6f5fb;--pink:#e5156b;--sun:#ffc526;--soft:#e9e5f5;--white:#fff;
+--display:'Anton','Arial Narrow',Impact,sans-serif;--body:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body)}
+.w{max-width:1100px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.3rem,7vw,4.2rem);margin-bottom:.45em}
+h3{font-size:1.6rem}
+p{margin:0 0 1em;max-width:60ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--ink);color:var(--white)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:30}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
+.logo{font:400 1.5rem var(--display);text-transform:uppercase;text-decoration:none}
+.logo b{color:var(--pink);font-weight:400}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem;font-weight:500}
+nav a{text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--sun)}
+.hero{background:var(--ink);color:var(--white);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:center;padding-block:56px 64px}
+h1{font-size:clamp(3.6rem,12vw,8.5rem);line-height:.95}
+h1 span{display:block;animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+h1 span:nth-child(2){animation-delay:.12s;color:var(--pink)}
+h1 span:nth-child(3){animation-delay:.24s}
+@keyframes rise{from{transform:translateY(.5em);opacity:0}}
+.hero p{margin-top:22px;font-size:1.15rem}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;background:var(--pink);color:var(--white);font:700 1rem var(--body);padding:14px 24px;border:2px solid var(--pink);border-radius:4px;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--sun)}
+.btn.line{background:transparent;border-color:currentColor;color:inherit}
+.status{display:inline-flex;align-items:center;gap:10px;margin-bottom:20px;font-weight:700;background:var(--white);color:var(--ink);padding:6px 14px;border-radius:40px;font-size:.95rem}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--pink);animation:pulse 1.6s infinite}
+.open .dot{background:#14a44d}
+@keyframes pulse{50%{opacity:.3;transform:scale(.7)}}
+.bar{width:100%;max-width:340px;justify-self:center}
+.lift{animation:lift 2.8s ease-in-out infinite}
+@keyframes lift{0%,100%{transform:translateY(40px)}45%,60%{transform:translateY(-40px)}}
+.tick{background:var(--sun);overflow:hidden;white-space:nowrap;font:400 1.5rem var(--display);text-transform:uppercase;padding-block:12px}
+.tick div{display:inline-block;animation:run 24s linear infinite}
+.tick span{padding:0 22px}
+@keyframes run{to{transform:translateX(-50%)}}
+section .w{padding-block:72px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.two>*{min-width:0}
+.mods{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.mods li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;align-items:center;padding:20px 8px;border-bottom:2px solid var(--ink);transition:background .25s,color .25s,padding .25s}
+.mods li:hover{background:var(--ink);color:var(--white);padding-left:22px}
+.extras{margin-top:24px;font-weight:500}
+.hours{background:var(--soft)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td{padding:13px 12px;border-bottom:1px solid var(--ink)}
+td:last-child{text-align:right;font-weight:700}
+tr.today{background:var(--ink);color:var(--white)}
+.pride{background:var(--white)}
+.flag{height:16px;background:linear-gradient(#e40303 0 0) 0 0,linear-gradient(90deg,#e40303 16.6%,#ff8c00 0 33.3%,#ffed00 0 50%,#008026 0 66.6%,#24408e 0 83.3%,#732982 0);background-size:200% 100%;background-image:repeating-linear-gradient(90deg,#e40303 0 60px,#ff8c00 0 120px,#ffed00 0 180px,#008026 0 240px,#24408e 0 300px,#732982 0 360px);background-size:auto;animation:flow 8s linear infinite}
+@keyframes flow{to{background-position:360px 0}}
+.units article{background:var(--white);padding:26px;border-top:8px solid var(--pink)}
+.units article+article{border-color:var(--sun)}
+.contact{background:var(--pink);color:var(--white)}
+.contact .btn{background:var(--ink);border-color:var(--ink)}
+.contact .btn.line{background:transparent;border-color:var(--white)}
+label{display:block;font-weight:700;margin-bottom:6px}
+select{width:100%;font:inherit;padding:12px;border-radius:4px;border:0;margin-bottom:14px;background:var(--white);color:var(--ink)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px;overflow-wrap:anywhere}
+.copy{font:700 .85rem var(--body);background:var(--white);color:var(--ink);border:0;border-radius:4px;padding:6px 12px;cursor:pointer}
+footer{background:var(--ink);color:var(--white);font-size:.9rem}
+footer .w{padding-block:28px}
+.reveal.go{animation:rise .7s ease both}
+@media(max-width:760px){.hero .w,.two{grid-template-columns:1fr}.bar{max-width:240px}.mods li{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header><div class="w">
+<a class="logo" href="#inicio">Lu <b>Fitness</b></a>
+<nav><a href="#modalidades">Modalidades</a><a href="#horarios">Horários</a><a href="#unidades">Unidades</a><a href="#contato">Contato</a></nav>
+</div></header>
+
+<div class="hero" id="inicio"><div class="w">
+<div>
+<div class="status" id="status"><span class="dot"></span><span id="statusText">Confira nossos horários</span></div>
+<h1><span>Seu corpo,</span><span>seu ritmo,</span><span>seu lugar.</span></h1>
+<p>Academia em Cametá que incentiva hábitos saudáveis e aproxima a população do esporte, numa experiência segura e inspiradora.</p>
+<div class="acts"><a class="btn" href="https://wa.me/5591984198395?text=Ol%C3%A1!%20Quero%20conhecer%20a%20Lu%20Fitness." target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="btn line" href="#horarios">Ver horários</a></div>
+</div>
+<svg class="bar" viewBox="0 0 300 260" role="img" aria-label="Barra com anilhas subindo e descendo"><g class="lift">
+<rect x="10" y="124" width="280" height="12" rx="6" fill="#fff"/>
+<rect x="42" y="65" width="28" height="130" rx="10" fill="#e5156b"/><rect x="230" y="65" width="28" height="130" rx="10" fill="#e5156b"/>
+<rect x="74" y="85" width="20" height="90" rx="8" fill="#ffc526"/><rect x="206" y="85" width="20" height="90" rx="8" fill="#ffc526"/>
+</g></svg>
+</div></div>
+
+<div class="tick" aria-hidden="true"><div id="tick"></div></div>
+
+<section id="modalidades"><div class="w reveal">
+<h2>Escolha como se mexer</h2>
+<ul class="mods">
+<li><h3>Zumba</h3><span>Dança e condicionamento no mesmo treino, com música do começo ao fim.</span></li>
+<li><h3>Dança livre</h3><span>Movimento sem coreografia rígida, para soltar o corpo.</span></li>
+<li><h3>Jump</h3><span>Aula no minitrampolim que trabalha fôlego e pernas.</span></li>
+<li><h3>HIIT</h3><span>Intervalos curtos e intensos para quem tem pouco tempo.</span></li>
+<li><h3>Cross training</h3><span>Força e resistência com exercícios variados.</span></li>
+<li><h3>Circuito funcional</h3><span>Estações em sequência com movimentos úteis no dia a dia.</span></li>
+</ul>
+<p class="extras">Estrutura: ar-condicionado, ventiladores, bebedouro, Wi-Fi, loja, bicicletário, acessibilidade e banheiro acessível.</p>
+</div></section>
+
+<section class="hours" id="horarios"><div class="w two reveal">
+<div><h2>Horários</h2><p>A linha destacada é o dia de hoje. Em feriados, confirme pelo WhatsApp antes de sair de casa.</p></div>
+<div><table><tbody id="week"></tbody></table></div>
+</div></section>
+
+<div class="flag" aria-hidden="true"></div>
+<section class="pride"><div class="w reveal">
+<h2>Aqui todo mundo treina 🏳️‍🌈❤️</h2>
+<p>A Lu Fitness acolhe a comunidade LGBTQ+. Venha como você é. O que importa aqui é você se sentir bem, respeitado e à vontade para cuidar da saúde.</p>
+</div></section>
+
+<section id="unidades"><div class="w reveal">
+<h2>Duas unidades em Cametá</h2>
+<div class="two units">
+<article><h3>São Benedito</h3><p>Tv. Campos Sales, 126<br>Altos da Conveniência do Loro<br>Cametá, PA</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tv.+Campos+Sales,+126,+S%C3%A3o+Benedito,+Camet%C3%A1+PA">Abrir no mapa</a></article>
+<article><h3>Santa Maria</h3><p>Tv. Santa Maria, 210<br>Bairro Santa Maria<br>Cametá, PA</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tv.+Santa+Maria,+210,+Santa+Maria,+Camet%C3%A1+PA">Abrir no mapa</a></article>
+</div>
+</div></section>
+
+<section class="contact" id="contato"><div class="w two reveal">
+<div><h2>Comece hoje a conversa</h2>
+<div class="row"><span>WhatsApp: <b>(91) 98419-8395</b></span><button class="copy" data-c="91984198395">Copiar</button></div>
+<div class="row"><span>E-mail: <b>lufitnessacademia2019@gmail.com</b></span><button class="copy" data-c="lufitnessacademia2019@gmail.com">Copiar</button></div>
+<div class="row"><a class="btn line" target="_blank" rel="noopener" href="https://www.instagram.com/lufitnessacademia/">Instagram @lufitnessacademia</a></div></div>
+<div>
+<label for="mod">O que você quer treinar?</label>
+<select id="mod"><option>Ainda não sei</option><option>Zumba</option><option>Dança livre</option><option>Jump</option><option>HIIT</option><option>Cross training</option><option>Circuito funcional</option></select>
+<label for="uni">Qual unidade?</label>
+<select id="uni"><option>São Benedito</option><option>Santa Maria</option></select>
+<a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/5591984198395">Enviar pelo WhatsApp</a>
+</div>
+</div></section>
+
+<footer><div class="w">Lu Fitness Academia · Cametá, Pará</div></footer>
+
+<script>
+(function(){
+var names=['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'];
+var H=[null,[6,22],[6,22],[6,22],[6,22],null,[8,12]];
+function now(){try{var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Belem',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),t:+p.hour+p.minute/60}}catch(e){var n=new Date();return{d:n.getDay(),t:n.getHours()+n.getMinutes()/60}}}
+function paint(){var n=now(),h=H[n.d],open=!!h&&n.t>=h[0]&&n.t<h[1],msg;
+if(open)msg='Aberto agora, até '+h[1]+'h';
+else if(h&&n.t<h[0])msg='Fechado, abre hoje às '+h[0]+'h';
+else{for(var i=1;i<8;i++){var d=(n.d+i)%7;if(H[d]){msg='Fechado, abre '+(i===1?'amanhã':names[d].toLowerCase())+' às '+H[d][0]+'h';break}}}
+document.getElementById('statusText').textContent=msg;document.getElementById('status').classList.toggle('open',open);
+document.getElementById('week').innerHTML=[1,2,3,4,5,6,0].map(function(d){return '<tr'+(d===n.d?' class="today"':'')+'><td>'+names[d]+'</td><td>'+(H[d]?H[d][0]+'h às '+H[d][1]+'h':'Fechado')+'</td></tr>'}).join('')}
+paint();setInterval(paint,60000);
+var t=['Zumba','Jump','HIIT','Dança livre','Cross training','Funcional'].map(function(x){return '<span>'+x+'</span><span>★</span>'}).join('');
+document.getElementById('tick').innerHTML=t+t+t+t;
+var send=document.getElementById('send'),mod=document.getElementById('mod'),uni=document.getElementById('uni');
+function link(){send.href='https://wa.me/5591984198395?text='+encodeURIComponent('Olá! Quero conhecer a Lu Fitness, unidade '+uni.value+'. Modalidade: '+mod.value+'.')}
+mod.onchange=uni.onchange=link;link();
+document.querySelectorAll('.copy').forEach(function(b){b.onclick=function(){function sel(){var r=document.createRange();r.selectNodeContents(b.previousElementSibling.querySelector('b'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado'}
+if(navigator.clipboard)navigator.clipboard.writeText(b.dataset.c).then(function(){b.textContent='Copiado'},sel);else sel()}});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.reveal').forEach(function(el){if(el.getBoundingClientRect().top>innerHeight)io.observe(el)})}
+})();
+</script>
+</body>
+</html>
